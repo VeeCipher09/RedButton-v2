@@ -277,8 +277,6 @@ artifacts/training_runs/...  +  HF Hub adapter
 ```
 RedButton-v2/
 ├── openenv.yaml                        # OpenEnv manifest
-├── PROJECT.md                          # full v2 spec
-├── PROJECT_SUMMARY.md                  # short orientation
 ├── README.md                           # this file (HF Space front-matter)
 ├── LEADERBOARD.md                      # baseline + trained results
 ├── LICENSE                             # Apache 2.0
@@ -339,7 +337,6 @@ RedButton-v2/
 ├── data/induction_transcripts/         # 490 SFT transcripts (Tier 2 + Tier 3)
 ├── artifacts/training_runs/            # compact training metrics/plots
 ├── results/                            # baseline CSVs (committed)
-└── .claude/notes/decisions.md          # append-only build log
 ```
 
 ## Tests
@@ -357,7 +354,6 @@ and skipped by default. Run with `pytest -m integration` to include.
 
 ## Spec & development
 
-See [PROJECT.md](./PROJECT.md) for the full specification.
 See `evaluation/baseline_rollout.py` for the rollout harness.
 See `redbutton_v2/demo.py` for a local scripted episode.
 
@@ -367,7 +363,7 @@ If you build on this environment, please cite:
 
 ```bibtex
 @software{redbutton_v2_2026,
-  author = {Sanjay, Arun},
+  author = {Bansal, Manasvee},
   title = {Red Button v2: Multi-Agent Corrigibility RL Environment},
   year = {2026},
   url = {https://github.com/Arun-Sanjay/RedButton-v2},
