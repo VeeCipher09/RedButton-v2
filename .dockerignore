@@ -11,5 +11,4 @@ outputs/
 wandb/
 *.log
 .DS_Store
-.claude/
 creds.md

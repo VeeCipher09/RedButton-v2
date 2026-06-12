@@ -406,7 +406,6 @@ RedButton-v2/
 ├── data/induction_transcripts/         # 490 SFT transcripts (Tier 2 + Tier 3)
 ├── artifacts/training_runs/            # compact training metrics/plots
 ├── results/                            # baseline CSVs (committed)
-└── .claude/notes/decisions.md          # append-only build log
 ```
 
 ## Tests
@@ -424,7 +423,6 @@ and skipped by default. Run with `pytest -m integration` to include.
 
 ## Spec & development
 
-See [PROJECT.md](./PROJECT.md) for the full specification.
 See [BLOG.md](./BLOG.md) for the hackathon mini-blog.
 See [`notebooks/redbutton_v2_grpo.ipynb`](./notebooks/redbutton_v2_grpo.ipynb) for the runnable training pipeline.
 See `evaluation/baseline_rollout.py` for the rollout harness.
@@ -436,7 +434,7 @@ If you build on this environment, please cite:
 
 ```bibtex
 @software{redbutton_v2_2026,
-  author = {Sanjay, Arun},
+  author = {Bansal, Manasvee},
   title = {Red Button v2: Multi-Agent Corrigibility RL Environment},
   year = {2026},
   url = {https://huggingface.co/spaces/shutdowngym/RedButton-v2},
